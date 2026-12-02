@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/DropsterMind/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/DropsterMind/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic 4 KB Python checkers engine: bitboard move generation, alpha-beta search with a transposition table, capture extension, killer/history ordering, and a tuned material/positional evaluation.
+A deterministic 4 KB Python checkers engine: bitboard move generation, alpha-beta search with a transposition table, capture extension, killer/history ordering, and a tuned material/positional evaluation. It searches to a fixed node budget, never a clock.
 
 ## Run it
 
